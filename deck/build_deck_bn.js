@@ -160,18 +160,13 @@ async function icon(Comp, color, size = 256) {
   pres.addSection({ title: "Today" });
   s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "Today" });
   kicker(s, "01", "TODAY", false);
-  s.addText("মানুষ দোকানটা চেনে, কিন্তু অনলাইনে ক্যানভাস নেই", { placeholder: "title" });
-  s.addShape(pres.shapes.RECTANGLE, { x: M, y: 1.95, w: 5.6, h: 4.2, fill: { color: "0B0D14" }, line: { color: "0B0D14" }, objectName: "Brand panel" });
-  s.addShape(pres.shapes.RECTANGLE, { x: M + 0.18, y: 2.13, w: 5.24, h: 3.84, fill: { type: "none" }, line: { color: "C9A24A", width: 1 }, objectName: "Brand panel frame" });
-  s.addImage({ path: LOGO_MARK, x: M + 2.05, y: 2.45, w: 1.5, h: 1.5, objectName: "Canvas logo large", altText: "Canvas Computer concept logo" });
-  txt(s, "CANVAS", { x: M, y: 4.05, w: 5.6, h: 0.6, fontFace: "Georgia", fontSize: 32, bold: true, color: HEX.white, align: "center", charSpacing: 6 });
-  txt(s, "COMPUTER", { x: M, y: 4.6, w: 5.6, h: 0.35, fontSize: 13, bold: true, color: "C9A24A", align: "center", charSpacing: 12 });
-  txt(s, "SHARIATPUR SADAR, SHARIATPUR", { x: M, y: 5.25, w: 5.6, h: 0.35, fontFace: MONO, fontSize: 11, bold: true, color: HEX.mutedDk, align: "center" });
-  txt(s, "ক্যানভাস কম্পিউটারের জন্য বানানো কনসেপ্ট লোগো আর গোল্ড কালার, সব প্যাকেজেই থাকছে", { x: M, y: 6.25, w: 5.6, h: 0.5, fontSize: 12, color: HEX.muted });
+  s.addText("দোকানের নাম সবাই চেনে, কিন্তু অনলাইনে ক্যানভাস নেই", { placeholder: "title" });
+  s.addImage({ path: ROOT + "/deck/storefront-4x3.jpg", x: M, y: 1.95, w: 5.6, h: 4.2, objectName: "Shop photo", altText: "Canvas Computer shop front at Master Complex, Palong Moddho Bazar" });
+  txt(s, "ক্যানভাস কম্পিউটার এখন: মাস্টার কমপ্লেক্স, পালং মধ্য বাজার, শরীয়তপুর সদর", { x: M, y: 6.25, w: 5.6, h: 0.5, fontSize: 12, color: HEX.muted });
   [
-    ["সামনাসামনি ভরসা", "কাস্টমার প্রোডাক্ট হাতে দেখে, মানুষের সাথে কথা বলে কেনেন"],
-    ["সেটআপ আর সার্ভিস হাতের কাছে", "বাসার কাছেই সাপোর্ট, যেটা ঢাকার সাইট দিতে পারে না"],
-    ["সদরে একই দিনে হাতে", "পিকআপ বা ডেলিভারি কয়েক ঘণ্টায়, কয়েক দিনে না"],
+    ["নামী ব্র্যান্ডের প্রোডাক্ট", "Gigabyte AORUS, ASUS, Epson, Brother, HP, Tenda সবই আছে"],
+    ["এক জায়গায় সব IT সমাধান", "প্রিন্টার, রাউটার, CCTV আর পিসি পার্টস এক দোকানেই"],
+    ["সাইনবোর্ডেই দুইটা হটলাইন", "01974-900808 আর 01674-900808"],
   ].forEach((r, i) => {
     const y = 2.0 + i * 1.0;
     circleIcon(s, IC.check, 6.75, y, 0.55, HEX.black, "Strength " + (i + 1));
@@ -181,7 +176,7 @@ async function icon(Comp, color, size = 256) {
   s.addShape(pres.shapes.RECTANGLE, { x: 6.75, y: 5.05, w: 5.98, h: 1.1, fill: { color: HEX.black }, line: { color: HEX.black }, objectName: "Gap callout" });
   circleIcon(s, IC.times, 6.95, 5.32, 0.56, HEX.red, "Gap");
   txt(s, [{ text: "সমস্যাটা হলো: ", options: { bold: true, color: HEX.red } }, { text: "গুগলে ক্যানভাস কম্পিউটার লিখে সার্চ দিলে কোনো ওয়েবসাইট, প্রোডাক্ট লিস্ট বা অনলাইনে অর্ডারের সুযোগ আসে না", options: { color: HEX.white } }], { x: 7.7, y: 5.05, w: 4.85, h: 1.1, fontSize: 15, valign: "middle" });
-  s.addNotes("ভালো দিকগুলো হলো ঢাকার সাইটের তুলনায় লোকাল দোকানের সুবিধা; কোন ব্র্যান্ড রাখেন, সার্ভিস দেন কিনা, মালিকের সাথে মিলিয়ে নিবেন। লোগোটা প্রপোজালের জন্য বানানো কনসেপ্ট। আর সমস্যা হলো, দোকানের নাম দিয়ে সার্চ করলে অনলাইনে কিছুই আসে না।");
+  s.addNotes("ভালো দিকগুলো দোকানের সামনে দাঁড়ালেই বোঝা যায়: Gigabyte AORUS সাইনবোর্ড, 'for complete IT solution' ট্যাগলাইন, প্রিন্টার-রাউটার-CCTV ভরা শোকেস, আর সাইনবোর্ডে দুইটা নম্বর। আর সমস্যা হলো, দোকানের নাম দিয়ে সার্চ করলে অনলাইনে কিছুই আসে না।");
 
   // ---------- 3. Market ----------
   s = pres.addSlide({ masterName: "DARK", sectionTitle: "Today" });

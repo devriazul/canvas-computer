@@ -159,18 +159,13 @@ async function icon(Comp, color, size = 256) {
   pres.addSection({ title: "Today" });
   s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "Today" });
   kicker(s, "01", "TODAY", false);
-  s.addText("A shop people trust, invisible online", { placeholder: "title" });
-  s.addShape(pres.shapes.RECTANGLE, { x: M, y: 1.95, w: 5.6, h: 4.2, fill: { color: "0B0D14" }, line: { color: "0B0D14" }, objectName: "Brand panel" });
-  s.addShape(pres.shapes.RECTANGLE, { x: M + 0.18, y: 2.13, w: 5.24, h: 3.84, fill: { type: "none" }, line: { color: "C9A24A", width: 1 }, objectName: "Brand panel frame" });
-  s.addImage({ path: LOGO_MARK, x: M + 2.05, y: 2.45, w: 1.5, h: 1.5, objectName: "Canvas logo large", altText: "Canvas Computer concept logo" });
-  txt(s, "CANVAS", { x: M, y: 4.05, w: 5.6, h: 0.6, fontFace: "Georgia", fontSize: 32, bold: true, color: HEX.white, align: "center", charSpacing: 6 });
-  txt(s, "COMPUTER", { x: M, y: 4.6, w: 5.6, h: 0.35, fontSize: 13, bold: true, color: "C9A24A", align: "center", charSpacing: 12 });
-  txt(s, "SHARIATPUR SADAR, SHARIATPUR", { x: M, y: 5.25, w: 5.6, h: 0.35, fontFace: MONO, fontSize: 11, bold: true, color: HEX.mutedDk, align: "center" });
-  txt(s, "Concept logo and gold brand colours for Canvas Computer, included in every package", { x: M, y: 6.25, w: 5.6, h: 0.5, fontSize: 12, italic: true, color: HEX.muted });
+  s.addText("A strong shop on the street, invisible online", { placeholder: "title" });
+  s.addImage({ path: ROOT + "/deck/storefront-4x3.jpg", x: M, y: 1.95, w: 5.6, h: 4.2, objectName: "Shop photo", altText: "Canvas Computer shop front at Master Complex, Palong Moddho Bazar" });
+  txt(s, "The Canvas Computer shop today: Master Complex, Palong Moddho Bazar, Shariatpur Sadar", { x: M, y: 6.25, w: 5.6, h: 0.5, fontSize: 12, italic: true, color: HEX.muted });
   [
-    ["Face-to-face trust", "Customers can see the product and talk to a real person"],
-    ["Setup and service nearby", "Help close to home, which Dhaka websites can't match"],
-    ["Same-day reach in Sadar", "Pickup or delivery in hours, not days"],
+    ["Trusted brands in stock", "Gigabyte AORUS, ASUS, Epson, Brother, HP and Tenda"],
+    ["For complete IT solution", "Printers, networking, CCTV and PC parts under one roof"],
+    ["Two hotlines on the sign", "01974-900808 and 01674-900808"],
   ].forEach((r, i) => {
     const y = 2.0 + i * 1.0;
     circleIcon(s, IC.check, 6.75, y, 0.55, HEX.black, "Strength " + (i + 1));
@@ -180,7 +175,7 @@ async function icon(Comp, color, size = 256) {
   s.addShape(pres.shapes.RECTANGLE, { x: 6.75, y: 5.05, w: 5.98, h: 1.1, fill: { color: HEX.black }, line: { color: HEX.black }, objectName: "Gap callout" });
   circleIcon(s, IC.times, 6.95, 5.32, 0.56, HEX.red, "Gap");
   txt(s, [{ text: "The gap: ", options: { bold: true, color: HEX.red } }, { text: "no website, online catalogue or online ordering for Canvas Computer turned up in a web search", options: { color: HEX.white } }], { x: 7.7, y: 5.05, w: 4.85, h: 1.1, fontSize: 15, valign: "middle" });
-  s.addNotes("Strengths are what any local shop has over Dhaka websites; confirm the details (brands stocked, service desk) with the owner. The logo is a concept I made for the pitch. The gap: a web search for the shop's name returned nothing about it.");
+  s.addNotes("Strengths come from the storefront: the Gigabyte AORUS signboard, the 'for complete IT solution' tagline, a window full of printers, routers and CCTV cameras, and both phone numbers on the sign. The gap: a web search for the shop's name returned nothing about it.");
 
   // ---------- 3. Market ----------
   s = pres.addSlide({ masterName: "DARK", sectionTitle: "Today" });
