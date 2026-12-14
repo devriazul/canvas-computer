@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 120" role="img" aria-label="Canvas Computer">
+  <defs><linearGradient id="ccg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DFA2"/><stop offset=".55" stop-color="#C9A24A"/><stop offset="1" stop-color="#8A6A1F"/></linearGradient></defs>
+  <rect x="4" y="4" width="112" height="112" rx="30" fill="#0B0D14"/>
+  <rect x="9" y="9" width="102" height="102" rx="25" fill="none" stroke="url(#ccg)" stroke-width="3"/>
+  <path d="M24 88 C 46 100, 84 96, 98 70" fill="none" stroke="url(#ccg)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="98" cy="64" r="5" fill="#F3DFA2"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-weight="700" font-size="46" fill="url(#ccg)" letter-spacing="-3">CC</text>
+  <text x="138" y="68" font-family="Georgia, Times New Roman, serif" font-weight="700" font-size="50" fill="#0B0D14" letter-spacing="3">CANVAS</text>
+  <text x="141" y="102" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#8A6A1F" letter-spacing="10.5">COMPUTER</text>
+</svg>
