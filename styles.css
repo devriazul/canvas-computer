@@ -532,3 +532,19 @@ body{letter-spacing:0}
 .visit-card .vc-sub{color:#C9A24A;letter-spacing:.42em;font-size:.8rem;font-weight:700;text-align:center}
 .visit-card .vc-loc{margin-top:18px;color:#C7CBD6;font-size:.9rem;display:flex;gap:6px;align-items:center;justify-content:center}
 .visit-card .vc-loc svg{width:16px;height:16px;color:#C9A24A}
+
+/* hero: decluttered */
+.hero-inner{padding-top:72px;padding-bottom:96px;gap:64px}
+@media (min-width:901px){.hero-inner{grid-template-columns:1fr 1fr}}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:22px 0 18px;max-width:12ch}
+.hero p{max-width:460px;margin:0}
+.hero-cta{margin:32px 0 28px}
+.trust{gap:10px 24px}
+.st-main{width:62%;left:19%;top:16%}
+.st-left{width:32%;left:5%;bottom:8%}
+.st-right{width:30%;right:6%;bottom:8%}
+.chip-pay{left:22px;right:auto;top:22px}
+.stage-logo{width:48px;right:22px;top:22px}
+.deals{margin-top:-44px}
+@media (max-width:900px){.hero-inner{padding-top:20px;padding-bottom:72px;gap:28px}.hero h1{max-width:none;margin:16px 0 12px}.hero-cta{margin:24px 0 20px}}
+@media (max-width:560px){.chip-pay{display:none!important}}
