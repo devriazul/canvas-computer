@@ -548,3 +548,9 @@ body{letter-spacing:0}
 .deals{margin-top:-44px}
 @media (max-width:900px){.hero-inner{padding-top:20px;padding-bottom:72px;gap:28px}.hero h1{max-width:none;margin:16px 0 12px}.hero-cta{margin:24px 0 20px}}
 @media (max-width:560px){.chip-pay{display:none!important}}
+
+/* real storefront photo */
+.visit-photo{position:relative;border-radius:22px;box-shadow:0 30px 60px -30px rgba(11,13,20,.55);outline:1px solid rgba(201,162,74,.45);outline-offset:6px}
+.visit .visit-photo img{aspect-ratio:4/3;object-position:center 18%;border-radius:22px}
+.visit-tag{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(11,13,20,.85);color:#F3DFA2;font-size:.82rem;font-weight:600;padding:8px 12px;border-radius:10px;backdrop-filter:blur(6px)}
+.visit-tag svg{width:16px;height:16px}
